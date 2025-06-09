@@ -13,7 +13,7 @@
               v-model="form.usuario"
               lazy-rules
               :rules="[
-                (val) => (val && val.length > 0) || 'Usuário é obrigatório',
+                (val) => (val && val.length > 0) || 'Usuario obrigatorio',
               ]"
               type="usuario"
             />

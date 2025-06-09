@@ -6,7 +6,7 @@
           <div row overflow class="q-ma-md">
             SGE - Sistema de Gerenciamento <br> de Exames
           </div>
-          <img class="q-ma-md" src="../../public/logo_mt_branco.png" alt="Governo de Mato Grosso">
+          <img class="q-ma-md" src="/src/public/logo_mt_branco.png" alt="Governo de Mato Grosso">
         </q-toolbar-title>
       </q-toolbar>
     </q-header>
