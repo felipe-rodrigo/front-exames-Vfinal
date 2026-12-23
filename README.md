@@ -19,19 +19,6 @@ Este repositório contém o **front-end em Vue 3 + Quasar Framework**, que conso
 
 ---
 
-## 📸 Telas
-
-<!-- Coloque os prints na pasta docs/ e ajuste os nomes abaixo -->
-| Login | Dashboard |
-|---|---|
-| ![Login](docs/login.png) | ![Dashboard](docs/dashboard.png) |
-
-| Lista de exames | Cadastro de exame |
-|---|---|
-| ![Exames](docs/exames.png) | ![Cadastro de exame](docs/exame-form.png) |
-
----
-
 ## ✨ Funcionalidades
 
 - **Pacientes:** cadastro, edição, listagem e exclusão (nome, Cartão SUS, data de nascimento, telefone e endereço)
