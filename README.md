@@ -4,6 +4,8 @@ Aplicação web para **cadastro e gerenciamento de exames médicos, pacientes e 
 
 Este repositório contém o **front-end em Vue 3 + Quasar Framework**, que consome uma **API REST em Java com Spring Boot e PostgreSQL**.
 
+> 🎨 Protótipos de tela no Figma: [abrir o projeto](https://www.figma.com/design/cnoZYQ6fn9MqbQyjg99mST/GEST%C3%83O-DE-EXAMES---ATUALIZADO--PROTOTIPOS-DE-TELA--Copy-?node-id=0-1)
+>
 > ✅ Projeto aprovado na avaliação final por atender a todos os requisitos propostos.
 
 ![Vue 3](https://img.shields.io/badge/Vue_3-42b883?logo=vue.js&logoColor=white)
@@ -48,8 +50,8 @@ O sistema foi desenvolvido seguindo todas as etapas de um projeto de software re
 
 1. **Levantamento de requisitos** e **documento de visão**
 2. **Modelagem do sistema** e **modelagem do banco de dados** (PostgreSQL)
-3. **Prototipação das telas e dos fluxos no Figma**
-4. **Back-end:** API REST em **Java com Spring Boot** — [link do repositório da API]
+3. **Prototipação das telas e dos fluxos no Figma** — [ver protótipos](https://www.figma.com/design/cnoZYQ6fn9MqbQyjg99mST/GEST%C3%83O-DE-EXAMES---ATUALIZADO--PROTOTIPOS-DE-TELA--Copy-?node-id=0-1)
+4. **Back-end:** API REST em **Java com Spring Boot** — [felipe-rodrigo/fic_dev_finalProject_NEW](https://github.com/felipe-rodrigo/fic_dev_finalProject_NEW)
 5. **Front-end:** este repositório, em **Vue 3 + Quasar**, consumindo a API via Axios
 
 ---
